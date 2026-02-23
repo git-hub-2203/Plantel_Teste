@@ -899,8 +899,6 @@ header {
   margin: 0;
   display: flex;
   flex-direction: column;
-  max-height: 500px;
-  min-height: 500px;
   transition: var(--transition) !important;
 }
 
@@ -929,6 +927,18 @@ header {
 
 .foto-canellas img {
   object-position: center -25px;
+}
+
+.foto-filipe img {
+  object-position: center -15px;
+}
+
+.foto-heitor img {
+  object-position: center -55px;
+}
+
+.foto-lucas img {
+  object-position: center -60px;
 }
 
 .info-professor {
